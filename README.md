@@ -25,7 +25,7 @@ boards into bio-potential data acquisition devices when paired with BioAmp hardw
 | Neuro Play Ground (NPG) Lite - Serial | 2V5 | 3-6 | 12-bit | 500 | 230400 | [NPG-LITE-Serial.ino](NPG-LITE-Serial/NPG-LITE-Serial.ino) |
 | Neuro Play Ground (NPG) Lite - BLE | 2V5 | 3-6 | 12-bit | 500 | - | [NPG-LITE-BLE.ino](NPG-LITE-BLE/NPG-LITE-BLE.ino) |
 | Neuro Play Ground (NPG) Lite - WiFi | 2V5 | 3-6 | 12-bit | 500 | - | [NPG-LITE-WiFi.ino](NPG-LITE-WiFi/NPG-LITE-WiFi.ino) |
-| STM32G4 Core Board | 3V3 | 16 | 12-bit | 500 | 230400 | [STM32G4-CORE-BOARD.ino](STM32G4-CORE-BOARD/STM32G4-CORE-BOARD.ino) |
+| STM32G4 Core Board | 3V3 | 16 | 12-bit | 250 | 230400 | [STM32G4-CORE-BOARD.ino](STM32G4-CORE-BOARD/STM32G4-CORE-BOARD.ino) |
 | STM32F4 Black Pill | 3V3 | 8 | 12-bit | 500 | 230400 | [STM32F4-BLACK-PILL.ino](STM32F4-BLACK-PILL/STM32F4-BLACK-PILL.ino) |
 | Arduino GIGA R1 (WiFi) | 3V3 | 6 | 16-bit | 500 | 230400 | [GIGA-R1.ino](GIGA-R1/GIGA-R1.ino) |
 | Raspberry PI Pico | 3V3 | 3 | 12-bit | 500 | 230400 | [RPI-PICO-RP2040.ino](RPI-PICO-RP2040/RPI-PICO-RP2040.ino) |
@@ -37,7 +37,7 @@ boards into bio-potential data acquisition devices when paired with BioAmp hardw
 | Maker Nano / Nano Clone (CH340) | 5V | 8 |  10-bit | 250 | 115200 | [AVR-NANO-UNO-MEGA.ino](AVR-NANO-UNO-MEGA/AVR-NANO-UNO-MEGA.ino) |
 | Maker UNO / UNO R3 Clone (CH340) | 5V | 6 | 10-bit | 250 | 115200 | [AVR-NANO-UNO-MEGA.ino](AVR-NANO-UNO-MEGA/AVR-NANO-UNO-MEGA.ino) |
 | MEGA 2560 Clone (CH340) | 5V | 16 | 10-bit | 250 | 115200 | [AVR-NANO-UNO-MEGA.ino](AVR-NANO-UNO-MEGA/AVR-NANO-UNO-MEGA.ino) |
-| ESP32-S3 | 3V3 | 16 | 12-bit | 500 | 230400 | [ESP32-S3.ino](ESP32-S3/ESP32-S3.ino) |
+| ESP32-S3 | 3V3 | 16 | 12-bit | 250 | 230400 | [ESP32-S3.ino](ESP32-S3/ESP32-S3.ino) |
 
 ## Prebuilt firmware
 
